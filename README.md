@@ -1,14 +1,24 @@
-<h1 align="center">Hi 👋, I'm Özgür</h1>
-<h3 align="center">A passionate fullstack developer from Turkey</h3>
+# Özgür Altınışık
 
-# 💫 About Me:
-🔭 I’m currently working on Full-stack E-commerce Project using ASP.NET Core<br><br>🌱 I’m currently learning Algorithm Design & Advanced Python<br><br>📫 How to reach me ozguraltinisik999@gmail.com
+Computer Science Student · Full-stack developer · Türkiye<br>
+I build practical tools end-to-end: web apps, automation bots and AI-powered utilities.<br>
+Open to: internship / junior roles
 
+📫 [LinkedIn](https://www.linkedin.com/in/ozguraltinisik) · dev.ozguraltinisik@gmail.com
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=OzgurAltinisik&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=OzgurAltinisik&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=OzgurAltinisik&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+## Featured projects
 
+| Project | What it does | Stack |
+|---|---|---|
+| [Crypto Trading Signal Bot](https://github.com/OzgurAltinisik/crypto-trading-bot) | Multi-strategy signal engine for Binance: backtesting, live paper trading, Telegram alerts | Python, ccxt, Docker, pytest |
+| [F1 Race Engineer](https://github.com/OzgurAltinisik/f1-race-engineer) · [▶ Live demo](https://f1-race-engineer-dugzyydht9g5aqsfk2nqld.streamlit.app/) | Real-time race strategy simulator: tires, pit windows, telemetry | Python, Streamlit |
+| [Smart Fragrance Tracker](https://github.com/OzgurAltinisik/FragranceTracker) | Scrapes perfume prices and emails you when they hit your target | Python, Selenium, ASP.NET Core MVC |
+| [Job Tracker](https://github.com/OzgurAltinisik/job-tracker) | Tracks job applications and compares listings with your CV using AI | TypeScript, Next.js |
+| [CV Analyzer](https://github.com/OzgurAltinisik/Cv-Analyzer) | Upload a PDF CV and get strengths, weaknesses and suggestions | Next.js, Groq (Llama 3.1) |
+| [Halısaha Rezervasyon](https://github.com/OzgurAltinisik/halisaha-rezervasyon-sistemi) | Online booking, payment flow and admin panel for pitch owners | C#, ASP.NET Core |
+
+## Tech I've shipped with
+**Languages:** Python · C# · TypeScript · JavaScript · Dart<br>
+**Web:** Next.js · React · ASP.NET Core · Express · Tailwind CSS<br>
+**Mobile:** Flutter<br>
+**Data & tools:** SQL Server · Docker · Selenium · Streamlit · LLM APIs (Groq)
